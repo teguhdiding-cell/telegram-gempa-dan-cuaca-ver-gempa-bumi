@@ -608,3 +608,5 @@
 27 Nov 202610:59:44 WIB2.6Pusat gempa berada di darat 13 km barat Bener Meriah
 28 Nov 202602:28:05 WIB4.3Pusat gempa berada di darat 7 km barat Poso
 28 Nov 202615:30:40 WIB4.6Pusat gempa berada di laut 125 km barat Jantho-Aceh Besar
+29 Nov 202621:14:12 WIB3.6Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai
+29 Nov 202621:33:41 WIB3.0Pusat gempa berada di darat 18 km barat laut Lombok Barat
