@@ -444,3 +444,4 @@
 28 Nov 202602:28:05 WIB4.3Pusat gempa berada di darat 7 km barat Poso
 28 Nov 202615:30:40 WIB4.6Pusat gempa berada di laut 125 km barat Jantho-Aceh Besar
 29 Nov 202604:03:26 WIB5.1114 km Tenggara MELONGUANE-SULUT
+29 Nov 202608:30:49 WIB5.2111 km Tenggara MELONGUANE-SULUT
