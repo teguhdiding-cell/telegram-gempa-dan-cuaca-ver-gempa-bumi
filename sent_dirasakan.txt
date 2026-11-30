@@ -610,3 +610,6 @@
 28 Nov 202615:30:40 WIB4.6Pusat gempa berada di laut 125 km barat Jantho-Aceh Besar
 29 Nov 202621:14:12 WIB3.6Pusat gempa berada di darat 35 km Utara Ruteng-Manggarai
 29 Nov 202621:33:41 WIB3.0Pusat gempa berada di darat 18 km barat laut Lombok Barat
+30 Nov 202600:37:51 WIB3.5Pusat gempa berada di laut 54 km utara Mbay, Nagekeo
+30 Nov 202602:39:46 WIB4.4Pusat gempa berada di laut 38 km utara Ruteng, Manggarai
+30 Nov 202608:39:06 WIB4.3Pusat gempa berada di laut 98 km tenggara Sumbawa Barat
