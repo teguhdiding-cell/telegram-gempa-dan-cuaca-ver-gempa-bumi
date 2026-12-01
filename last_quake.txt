@@ -449,3 +449,4 @@
 30 Nov 202608:39:06 WIB4.3Pusat gempa berada di laut 98 km tenggara Sumbawa Barat
 30 Nov 202619:28:04 WIB4.1Pusat gempa berada di darat 19 km barat laut Tanggamus
 01 Des 202605:18:01 WIB4.1Pusat gempa berada di darat 33 timur Kota Jayapura
+02 Des 202604:46:19 WIB3.2Pusat gempa berada di laut 20 km barat laut Lombok Barat
