@@ -617,3 +617,4 @@
 30 Nov 202619:28:04 WIB4.1Pusat gempa berada di darat 19 km barat laut Tanggamus
 01 Des 202605:18:01 WIB4.1Pusat gempa berada di darat 33 timur Kota Jayapura
 02 Des 202604:46:19 WIB3.2Pusat gempa berada di laut 20 km barat laut Lombok Barat
+02 Des 202620:17:44 WIB5.5Pusat gempa berada di laut 50 km barat Pariaman
