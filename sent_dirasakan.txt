@@ -618,3 +618,8 @@
 01 Des 202605:18:01 WIB4.1Pusat gempa berada di darat 33 timur Kota Jayapura
 02 Des 202604:46:19 WIB3.2Pusat gempa berada di laut 20 km barat laut Lombok Barat
 02 Des 202620:17:44 WIB5.5Pusat gempa berada di laut 50 km barat Pariaman
+03 Des 202602:44:45 WIB4.0Pusat gempa berada di laut 39 km utara Mbay-Nagekeo
+03 Des 202603:20:38 WIB3.5Pusat gempa berada di darat 8 km barat laut Kota Jayapura
+03 Des 202605:38:56 WIB4.1Pusat gempa berada di laut 60 km Timur Laut RUTENG-MANGGARAI
+03 Des 202618:32:10 WIB5.5Pusat gempa berada di laut 35 km Timur Laut Nagekeo
+03 Des 202619:03:16 WIB4.4Pusat gempa berada di laut 66 km selatan Kuta Selatan
