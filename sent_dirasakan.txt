@@ -623,3 +623,5 @@
 03 Des 202605:38:56 WIB4.1Pusat gempa berada di laut 60 km Timur Laut RUTENG-MANGGARAI
 03 Des 202618:32:10 WIB5.5Pusat gempa berada di laut 35 km Timur Laut Nagekeo
 03 Des 202619:03:16 WIB4.4Pusat gempa berada di laut 66 km selatan Kuta Selatan
+04 Des 202608:32:59 WIB3.2Pusat gempa berada di laut 19 km barat laut Lombok Barat
+04 Des 202609:18:12 WIB3.0Pusat gempa berada di laut 20 km barat laut Lombok Barat
