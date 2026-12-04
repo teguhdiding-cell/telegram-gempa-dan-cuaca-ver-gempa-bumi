@@ -453,3 +453,4 @@
 02 Des 202620:17:44 WIB5.5Pusat gempa berada di laut 50 km barat Pariaman
 03 Des 202619:03:16 WIB4.4Pusat gempa berada di laut 66 km selatan Kuta Selatan
 04 Des 202609:18:12 WIB3.0Pusat gempa berada di laut 20 km barat laut Lombok Barat
+04 Des 202617:07:59 WIB4.4Pusat gempa berada di laut 73 km barat Seluma
