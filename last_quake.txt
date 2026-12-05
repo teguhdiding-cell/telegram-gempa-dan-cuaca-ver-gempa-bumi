@@ -454,3 +454,4 @@
 03 Des 202619:03:16 WIB4.4Pusat gempa berada di laut 66 km selatan Kuta Selatan
 04 Des 202609:18:12 WIB3.0Pusat gempa berada di laut 20 km barat laut Lombok Barat
 04 Des 202617:07:59 WIB4.4Pusat gempa berada di laut 73 km barat Seluma
+05 Des 202618:50:26 WIB3.9Pusat gempa berada di laut 65 km utara Ruteng-Manggarai
