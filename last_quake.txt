@@ -458,3 +458,4 @@
 06 Des 202613:03:18 WIB5.1Pusat gempa berada di laut 89 km timur laut Bangkalan
 07 Des 202600:33:58 WIB5.374 km BaratLaut ROTENDAO-NTT
 07 Des 202607:49:06 WIB4.3Pusat gempa berada di laut 21 km Barat Daya PulauNumfor
+07 Des 202621:51:13 WIB4.5Pusat gempa berada di laut 47 km utara Ruteng, Manggarai

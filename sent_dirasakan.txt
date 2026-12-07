@@ -630,3 +630,5 @@
 05 Des 202618:50:26 WIB3.9Pusat gempa berada di laut 65 km utara Ruteng-Manggarai
 06 Des 202613:03:18 WIB5.1Pusat gempa berada di laut 89 km timur laut Bangkalan
 07 Des 202607:49:06 WIB4.3Pusat gempa berada di laut 21 km Barat Daya PulauNumfor
+07 Des 202614:10:25 WIB4.7Pusat gempa berada di 77 km Selatan Bone Bolango
+07 Des 202621:51:13 WIB4.5Pusat gempa berada di laut 47 km utara Ruteng, Manggarai
