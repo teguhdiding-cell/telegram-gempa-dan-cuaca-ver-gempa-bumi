@@ -632,3 +632,5 @@
 07 Des 202607:49:06 WIB4.3Pusat gempa berada di laut 21 km Barat Daya PulauNumfor
 07 Des 202614:10:25 WIB4.7Pusat gempa berada di 77 km Selatan Bone Bolango
 07 Des 202621:51:13 WIB4.5Pusat gempa berada di laut 47 km utara Ruteng, Manggarai
+08 Des 202608:03:46 WIB5.3Pusat gempa berada di laut 31 km barat laut Pulau Panjang
+08 Des 202611:06:51 WIB3.7Pusat gempa berada di laut 27 km barat laut Pulau Panjang
