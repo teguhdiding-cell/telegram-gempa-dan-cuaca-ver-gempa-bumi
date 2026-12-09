@@ -462,3 +462,4 @@
 08 Des 202611:06:51 WIB3.7Pusat gempa berada di laut 27 km barat laut Pulau Panjang
 08 Des 202612:56:01 WIB5.471 km TimurLaut MALUKUBRTDAYA
 08 Des 202623:27:39 WIB2.6Pusat gempa berada di laut 18 km Barat Laut Lombok Barat
+09 Des 202619:03:12 WIB4.6Pusat gempa berada di laut 82 km Selatan Tanggamus
