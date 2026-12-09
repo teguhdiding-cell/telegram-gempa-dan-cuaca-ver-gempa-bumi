@@ -634,3 +634,5 @@
 07 Des 202621:51:13 WIB4.5Pusat gempa berada di laut 47 km utara Ruteng, Manggarai
 08 Des 202608:03:46 WIB5.3Pusat gempa berada di laut 31 km barat laut Pulau Panjang
 08 Des 202611:06:51 WIB3.7Pusat gempa berada di laut 27 km barat laut Pulau Panjang
+08 Des 202623:16:33 WIB2.6Pusat gempa berada di laut 23 km Tenggara Kendari
+08 Des 202623:27:39 WIB2.6Pusat gempa berada di laut 18 km Barat Laut Lombok Barat
