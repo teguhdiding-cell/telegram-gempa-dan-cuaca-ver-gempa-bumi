@@ -639,3 +639,6 @@
 09 Des 202619:03:12 WIB4.6Pusat gempa berada di laut 82 km Selatan Tanggamus
 10 Des 202601:01:21 WIB5.3Pusat gempa berada di laut 87 km tenggara Pacitan
 10 Des 202609:56:47 WIB4.6Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar
+10 Des 202615:17:47 WIB3.3Pusat gempa berada di darat 16 km utara Tanggamus
+10 Des 202617:53:29 WIB3.6Pusat gempa berada di laut 19 km barat laut Lombok Barat
+10 Des 202618:55:11 WIB3.5Pusat gempa berada di darat 15 km Utara Tanggamus
