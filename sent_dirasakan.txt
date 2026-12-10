@@ -637,3 +637,5 @@
 08 Des 202623:16:33 WIB2.6Pusat gempa berada di laut 23 km Tenggara Kendari
 08 Des 202623:27:39 WIB2.6Pusat gempa berada di laut 18 km Barat Laut Lombok Barat
 09 Des 202619:03:12 WIB4.6Pusat gempa berada di laut 82 km Selatan Tanggamus
+10 Des 202601:01:21 WIB5.3Pusat gempa berada di laut 87 km tenggara Pacitan
+10 Des 202609:56:47 WIB4.6Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar

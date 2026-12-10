@@ -463,3 +463,4 @@
 08 Des 202612:56:01 WIB5.471 km TimurLaut MALUKUBRTDAYA
 08 Des 202623:27:39 WIB2.6Pusat gempa berada di laut 18 km Barat Laut Lombok Barat
 09 Des 202619:03:12 WIB4.6Pusat gempa berada di laut 82 km Selatan Tanggamus
+10 Des 202609:56:47 WIB4.6Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar
