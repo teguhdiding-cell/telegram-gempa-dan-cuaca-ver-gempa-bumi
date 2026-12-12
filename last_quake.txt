@@ -466,3 +466,4 @@
 10 Des 202609:56:47 WIB4.6Pusat gempa berada di darat 11 km timur laut Jantho, Aceh Besar
 10 Des 202618:55:11 WIB3.5Pusat gempa berada di darat 15 km Utara Tanggamus
 11 Des 202615:26:07 WIB3.8Pusat gempa berada di darat 7 km barat Bener Meriah
+12 Des 202609:05:55 WIB3.8Pusat gempa berada di laut 39 km utara Dompu
