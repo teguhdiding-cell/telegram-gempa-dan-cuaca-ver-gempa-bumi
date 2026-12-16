@@ -644,3 +644,6 @@
 10 Des 202618:55:11 WIB3.5Pusat gempa berada di darat 15 km Utara Tanggamus
 11 Des 202615:26:07 WIB3.8Pusat gempa berada di darat 7 km barat Bener Meriah
 12 Des 202609:05:55 WIB3.8Pusat gempa berada di laut 39 km utara Dompu
+15 Des 202618:17:09 WIB3.2Pusat gempa berada di darat 67 km barat laut Poso
+15 Des 202618:51:58 WIB3.0Pusat gempa berada di laut 68 km Barat Laut Poso
+16 Des 202607:47:27 WIB3.8Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT
