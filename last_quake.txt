@@ -469,3 +469,4 @@
 12 Des 202609:05:55 WIB3.8Pusat gempa berada di laut 39 km utara Dompu
 12 Des 202618:20:37 WIB5.4111 km Tenggara MELONGUANE-SULUT
 16 Des 202607:47:27 WIB3.8Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT
+17 Des 202609:48:19 WIB2.8Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur

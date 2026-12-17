@@ -647,3 +647,4 @@
 15 Des 202618:17:09 WIB3.2Pusat gempa berada di darat 67 km barat laut Poso
 15 Des 202618:51:58 WIB3.0Pusat gempa berada di laut 68 km Barat Laut Poso
 16 Des 202607:47:27 WIB3.8Pusat gempa berada di laut 33 km utara Ruteng Manggarai NTT
+17 Des 202609:48:19 WIB2.8Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur
