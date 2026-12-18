@@ -650,3 +650,4 @@
 17 Des 202609:48:19 WIB2.8Pusat gempa berada di darat 9 km Barat Daya Kolaka Timur
 18 Des 202611:31:14 WIB3.3Pusat gempa berada di darat 7 km timur Padang Panjang
 18 Des 202614:06:49 WIB6.8Pusat gempa berada di laut 103 km barat laut Saburaijua
+18 Des 202618:39:42 WIB3.1Pusat gempa berada di darat 18 km selatan Bantul
