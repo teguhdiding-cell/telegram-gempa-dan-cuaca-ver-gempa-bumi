@@ -654,3 +654,5 @@
 19 Des 202613:03:03 WIB5.9Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur
 20 Des 202613:45:43 WIB3.8Pusat gempa berada di laut 30 km timur Morowali
 22 Des 202609:21:26 WIB3.7Pusat gempa berada di darat 64 km Timur Laut Luwu utara
+22 Des 202616:11:55 WIB4.2Pusat gempa berada di laut 75 km arah Barat Daya Kab. Pangandaran
+22 Des 202616:30:16 WIB5.1Pusat gempa berada di laut 87 km Barat Daya Tanggamus
