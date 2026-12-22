@@ -474,3 +474,4 @@
 18 Des 202618:39:42 WIB3.1Pusat gempa berada di darat 18 km selatan Bantul
 19 Des 202613:03:03 WIB5.9Pusat gempa berada di laut 201 km barat daya Seram Bagian Timur
 20 Des 202613:45:43 WIB3.8Pusat gempa berada di laut 30 km timur Morowali
+22 Des 202609:21:26 WIB3.7Pusat gempa berada di darat 64 km Timur Laut Luwu utara
