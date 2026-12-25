@@ -658,3 +658,4 @@
 22 Des 202616:30:16 WIB5.1Pusat gempa berada di laut 87 km Barat Daya Tanggamus
 23 Des 202605:52:10 WIB3.0Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur
 23 Des 202620:28:36 WIB2.9Pusat gempa berada di darat 13 km barat Bukittinggi
+24 Des 202621:22:38 WIB5.4Pusat gempa berada di laut 99 km BaratDaya Kep-Mentawai
