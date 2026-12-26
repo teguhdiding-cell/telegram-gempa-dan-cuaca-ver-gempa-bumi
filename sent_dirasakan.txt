@@ -659,3 +659,4 @@
 23 Des 202605:52:10 WIB3.0Pusat gempa berada di darat 5 km Barat Daya Kab. Cianjur
 23 Des 202620:28:36 WIB2.9Pusat gempa berada di darat 13 km barat Bukittinggi
 24 Des 202621:22:38 WIB5.4Pusat gempa berada di laut 99 km BaratDaya Kep-Mentawai
+26 Des 202604:52:21 WIB5.9Pusat gempa berada di laut 104 km Barat Laut Toli-Toli
