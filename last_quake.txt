@@ -482,3 +482,4 @@
 24 Des 202621:22:38 WIB5.4Pusat gempa berada di laut 99 km BaratDaya Kep-Mentawai
 26 Des 202604:52:21 WIB5.9Pusat gempa berada di laut 104 km Barat Laut Toli-Toli
 27 Des 202604:08:33 WIB5.6136 km TimurLaut LARANTUKA-NTT
+27 Des 202611:03:09 WIB5.2Pusat gempa berada di laut 17 km Timur Laut Buru
