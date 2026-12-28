@@ -485,3 +485,4 @@
 27 Des 202611:03:09 WIB5.2Pusat gempa berada di laut 17 km Timur Laut Buru
 27 Des 202618:05:35 WIB4.4Pusat gempa berada di laut 110 km Barat Daya Kuta Selatan
 28 Des 202603:48:32 WIB3.2Pusat gempa berada di darat 20 km barat daya Kab. Purwakarta
+29 Des 202601:45:30 WIB4.7Pusat gempa berada di laut 65 km barat Ternate
