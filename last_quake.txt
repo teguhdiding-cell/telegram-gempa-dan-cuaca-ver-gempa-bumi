@@ -487,3 +487,4 @@
 28 Des 202603:48:32 WIB3.2Pusat gempa berada di darat 20 km barat daya Kab. Purwakarta
 29 Des 202601:45:30 WIB4.7Pusat gempa berada di laut 65 km barat Ternate
 29 Des 202612:08:13 WIB3.4Pusat gempa berada di darat 102 km Timur Laut Bontang
+29 Des 202623:36:38 WIB4.5Pusat gempa berada di laut 80 km barat daya Kab. Pangandaran
