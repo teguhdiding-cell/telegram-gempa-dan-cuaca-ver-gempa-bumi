@@ -666,3 +666,4 @@
 29 Des 202601:45:30 WIB4.7Pusat gempa berada di laut 65 km barat Ternate
 29 Des 202612:08:13 WIB3.4Pusat gempa berada di darat 102 km Timur Laut Bontang
 29 Des 202623:36:38 WIB4.5Pusat gempa berada di laut 80 km barat daya Kab. Pangandaran
+30 Des 202613:05:47 WIB4.6Pusat gempa berada di laut 15 km timur laut Situbondo
